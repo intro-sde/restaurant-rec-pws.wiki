@@ -5,7 +5,7 @@
 Success Response:
 
 Code: `200`
-Content: Academe, n.:Success in life is to eat what you like and let the food fight it out inside. (Mark Twain)
+Content: Success in life is to eat what you like and let the food fight it out inside. (Mark Twain)
 
 ---
 
